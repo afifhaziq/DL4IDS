@@ -1,0 +1,60 @@
+_wandb:
+    value:
+        cli_version: 0.23.1
+        e:
+            qds2715efjrm6chd5whueolegt45cg9k:
+                codePath: IDS/IDS_CICIDS2017.py
+                codePathLocal: IDS_CICIDS2017.py
+                cpu_count: 16
+                cpu_count_logical: 32
+                cudaVersion: "13.0"
+                disk:
+                    /:
+                        total: "1081101176832"
+                        used: "441045291008"
+                email: afifhaziq3078@gmail.com
+                executable: /home/afifhaziq/DL4IDS/.venv/bin/python3
+                gpu: NVIDIA GeForce RTX 4080 SUPER
+                gpu_count: 1
+                gpu_nvidia:
+                    - architecture: Ada
+                      memoryTotal: "17171480576"
+                      name: NVIDIA GeForce RTX 4080 SUPER
+                      uuid: GPU-6de7d46e-2a3c-874c-54a0-20564293b5ee
+                host: 61d73281721a
+                memory:
+                    total: "50513887232"
+                os: Linux-5.15.153.1-microsoft-standard-WSL2-x86_64-with-glibc2.35
+                program: /home/afifhaziq/DL4IDS/IDS/IDS_CICIDS2017.py
+                python: CPython 3.12.4
+                root: /home/afifhaziq/DL4IDS/IDS
+                startedAt: "2025-12-21T07:34:30.325767Z"
+                writerId: qds2715efjrm6chd5whueolegt45cg9k
+        m: []
+        python_version: 3.12.4
+        t:
+            "1":
+                - 1
+                - 5
+                - 53
+            "2":
+                - 1
+                - 5
+                - 53
+            "3":
+                - 1
+                - 16
+            "4": 3.12.4
+            "5": 0.23.1
+            "12": 0.23.1
+            "13": linux-x86_64
+batch_size:
+    value: 256
+learning_rate:
+    value: 0.001
+num_epochs:
+    value: 10
+optimizer:
+    value: AdamW
+scheduler:
+    value: ReduceLROnPlateau

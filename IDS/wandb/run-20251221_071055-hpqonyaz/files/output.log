@@ -1,0 +1,87 @@
+Epoch 1/10: 100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 17693/17693 [00:35<00:00, 505.10it/s]
+Model saved to IDS_CICIDS2017.pth
+Epoch 1/10, Train Loss: 0.0723, Val Loss: 0.0738, Learning Rate: 0.001000
+Epoch 2/10: 100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 17693/17693 [00:34<00:00, 507.59it/s]
+Epoch 2/10, Train Loss: 0.0474, Val Loss: 0.0883, Learning Rate: 0.001000
+Epoch 3/10: 100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 17693/17693 [00:34<00:00, 505.96it/s]
+Epoch 3/10, Train Loss: 0.0398, Val Loss: 0.2101, Learning Rate: 0.001000
+Epoch 4/10: 100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 17693/17693 [00:35<00:00, 504.71it/s]
+Epoch 4/10, Train Loss: 0.0372, Val Loss: 0.1035, Learning Rate: 0.001000
+Epoch 5/10: 100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 17693/17693 [00:38<00:00, 460.44it/s]
+Model saved to IDS_CICIDS2017.pth
+Epoch 5/10, Train Loss: 0.0358, Val Loss: 0.0568, Learning Rate: 0.001000
+Epoch 6/10: 100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 17693/17693 [00:34<00:00, 510.32it/s]
+Model saved to IDS_CICIDS2017.pth
+Epoch 6/10, Train Loss: 0.0345, Val Loss: 0.0292, Learning Rate: 0.001000
+Epoch 7/10: 100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 17693/17693 [00:35<00:00, 497.74it/s]
+Epoch 7/10, Train Loss: 0.0343, Val Loss: 0.7182, Learning Rate: 0.001000
+Epoch 8/10: 100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 17693/17693 [00:35<00:00, 491.65it/s]
+Model saved to IDS_CICIDS2017.pth
+Epoch 8/10, Train Loss: 0.0336, Val Loss: 0.0255, Learning Rate: 0.001000
+Epoch 9/10: 100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 17693/17693 [00:35<00:00, 491.69it/s]
+Epoch 9/10, Train Loss: 0.0333, Val Loss: 0.3922, Learning Rate: 0.001000
+Epoch 10/10: 100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 17693/17693 [00:35<00:00, 498.30it/s]
+Epoch 10/10, Train Loss: 0.0329, Val Loss: 0.3270, Learning Rate: 0.001000
+
+--- Starting Final Test ---
+Final Test Accuracy: 99.13%
+--- Classification Report ---
+/home/afifhaziq/DL4IDS/.venv/lib/python3.12/site-packages/sklearn/metrics/_classification.py:1833: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 in labels with no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, f"{metric.capitalize()} is", result.shape[0])
+/home/afifhaziq/DL4IDS/.venv/lib/python3.12/site-packages/sklearn/metrics/_classification.py:1833: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 in labels with no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, f"{metric.capitalize()} is", result.shape[0])
+/home/afifhaziq/DL4IDS/.venv/lib/python3.12/site-packages/sklearn/metrics/_classification.py:1833: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 in labels with no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, f"{metric.capitalize()} is", result.shape[0])
+                          precision    recall  f1-score   support
+
+                  Benign     0.9921    0.9974    0.9947    227310
+                     Bot     0.5899    0.6531    0.6199       196
+                    DDoS     0.9986    0.9988    0.9987     12803
+           DoS GoldenEye     0.9730    0.9786    0.9758      1030
+                DoS Hulk     0.9956    0.9355    0.9646     23108
+        DoS Slowhttptest     0.8817    0.9891    0.9323       550
+           DoS slowloris     0.9659    0.9776    0.9717       580
+             FTP-Patator     0.9689    0.9824    0.9756       794
+              Heartbleed     1.0000    1.0000    1.0000         1
+            Infiltration     0.0000    0.0000    0.0000         3
+                PortScan     0.9890    0.9990    0.9940     15893
+             SSH-Patator     0.8291    0.9864    0.9009       590
+  Web Attack Brute Force     0.9444    0.1133    0.2024       150
+Web Attack Sql Injection     0.0000    0.0000    0.0000         2
+          Web Attack XSS     1.0000    0.0308    0.0597        65
+
+                accuracy                         0.9913    283075
+               macro avg     0.8085    0.7095    0.7060    283075
+            weighted avg     0.9914    0.9913    0.9910    283075
+
+--- Confusion Matrix ---
+[[226712     89     18     27     89     63     15     24      0      0
+     174     98      1      0      0]
+ [    68    128      0      0      0      0      0      0      0      0
+       0      0      0      0      0]
+ [    14      0  12788      1      0      0      0      0      0      0
+       0      0      0      0      0]
+ [    21      0      0   1008      0      1      0      0      0      0
+       0      0      0      0      0]
+ [  1491      0      0      0  21617      0      0      0      0      0
+       0      0      0      0      0]
+ [     3      0      0      0      0    544      3      0      0      0
+       0      0      0      0      0]
+ [     3      0      0      0      0      9    567      0      0      0
+       0      1      0      0      0]
+ [    12      0      0      0      0      0      1    780      0      0
+       0      1      0      0      0]
+ [     0      0      0      0      0      0      0      0      1      0
+       0      0      0      0      0]
+ [     3      0      0      0      0      0      0      0      0      0
+       0      0      0      0      0]
+ [     7      0      0      0      7      0      1      0      0      0
+   15877      1      0      0      0]
+ [     4      0      0      0      0      0      0      1      0      0
+       3    582      0      0      0]
+ [   116      0      0      0      0      0      0      0      0      0
+       0     17     17      0      0]
+ [     0      0      0      0      0      0      0      0      0      0
+       0      2      0      0      0]
+ [    63      0      0      0      0      0      0      0      0      0
+       0      0      0      0      2]]

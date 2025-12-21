@@ -1,0 +1,12 @@
+.venv/
+*__pycache__
+.ipynb_checkpoints/
+*.pyc
+data/FashionMNIST
+data/CICIDS2017/csv/
+data/CICIDS2017/train.npy
+data/CICIDS2017/test.npy
+data/CICIDS2017/val.npy
+data/CICIDS2017/class_names.npy
+data/CICIDS2017/scaler.pkl
+

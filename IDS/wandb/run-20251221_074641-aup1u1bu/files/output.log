@@ -1,0 +1,76 @@
+Epoch 1/10: 100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 17693/17693 [00:35<00:00, 494.53it/s]
+Model saved to IDS_CICIDS2017.pth
+Epoch 1/10, Train Loss: 0.0741, Val Loss: 0.0547, Learning Rate: 0.001000
+Epoch 2/10: 100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 17693/17693 [00:35<00:00, 504.91it/s]
+Epoch 2/10, Train Loss: 0.0449, Val Loss: 0.5871, Learning Rate: 0.001000
+Epoch 3/10: 100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 17693/17693 [00:35<00:00, 496.22it/s]
+Epoch 3/10, Train Loss: 0.0365, Val Loss: 0.6366, Learning Rate: 0.001000
+Epoch 4/10: 100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 17693/17693 [00:37<00:00, 475.55it/s]
+Epoch 4/10, Train Loss: 0.0337, Val Loss: 0.2588, Learning Rate: 0.001000
+Epoch 5/10: 100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 17693/17693 [00:35<00:00, 502.22it/s]
+Epoch 5/10, Train Loss: 0.0322, Val Loss: 0.9594, Learning Rate: 0.000100
+Epoch 6/10: 100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 17693/17693 [00:35<00:00, 492.04it/s]
+Epoch 6/10, best_val=0.054651
+
+--- Starting Final Test ---
+Final Test Accuracy: 97.49%
+--- Classification Report ---
+/home/afifhaziq/DL4IDS/.venv/lib/python3.12/site-packages/sklearn/metrics/_classification.py:1833: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 in labels with no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, f"{metric.capitalize()} is", result.shape[0])
+/home/afifhaziq/DL4IDS/.venv/lib/python3.12/site-packages/sklearn/metrics/_classification.py:1833: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 in labels with no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, f"{metric.capitalize()} is", result.shape[0])
+/home/afifhaziq/DL4IDS/.venv/lib/python3.12/site-packages/sklearn/metrics/_classification.py:1833: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 in labels with no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, f"{metric.capitalize()} is", result.shape[0])
+                          precision    recall  f1-score   support
+
+                  Benign     0.9757    0.9936    0.9846    227310
+                     Bot     0.5877    0.6327    0.6093       196
+                    DDoS     0.9981    0.9957    0.9969     12803
+           DoS GoldenEye     0.9829    0.9485    0.9654      1030
+                DoS Hulk     0.9950    0.8875    0.9382     23108
+        DoS Slowhttptest     0.8674    0.9400    0.9023       550
+           DoS slowloris     0.9655    0.9155    0.9398       580
+             FTP-Patator     0.9654    0.5970    0.7377       794
+              Heartbleed     0.0000    0.0000    0.0000         1
+            Infiltration     0.0000    0.0000    0.0000         3
+                PortScan     0.9320    0.8575    0.8932     15893
+             SSH-Patator     0.7929    0.9797    0.8764       590
+  Web Attack Brute Force     1.0000    0.0667    0.1250       150
+Web Attack Sql Injection     0.0000    0.0000    0.0000         2
+          Web Attack XSS     0.0000    0.0000    0.0000        65
+
+                accuracy                         0.9749    283075
+               macro avg     0.6708    0.5876    0.5979    283075
+            weighted avg     0.9747    0.9749    0.9740    283075
+
+--- Confusion Matrix ---
+[[225866     87     23     16    103     67      5     17      0      0
+     995    131      0      0      0]
+ [    72    124      0      0      0      0      0      0      0      0
+       0      0      0      0      0]
+ [    54      0  12748      1      0      0      0      0      0      0
+       0      0      0      0      0]
+ [    52      0      0    977      0      0      1      0      0      0
+       0      0      0      0      0]
+ [  2600      0      0      0  20508      0      0      0      0      0
+       0      0      0      0      0]
+ [    21      0      0      0      0    517     12      0      0      0
+       0      0      0      0      0]
+ [    36      0      0      0      0     12    531      0      0      0
+       0      1      0      0      0]
+ [   318      0      0      0      0      0      1    474      0      0
+       0      1      0      0      0]
+ [     1      0      0      0      0      0      0      0      0      0
+       0      0      0      0      0]
+ [     3      0      0      0      0      0      0      0      0      0
+       0      0      0      0      0]
+ [  2263      0      1      0      0      0      0      0      0      0
+   13628      1      0      0      0]
+ [    12      0      0      0      0      0      0      0      0      0
+       0    578      0      0      0]
+ [   125      0      0      0      0      0      0      0      0      0
+       0     15     10      0      0]
+ [     0      0      0      0      0      0      0      0      0      0
+       0      2      0      0      0]
+ [    65      0      0      0      0      0      0      0      0      0
+       0      0      0      0      0]]
