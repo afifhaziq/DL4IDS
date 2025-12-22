@@ -1,4 +1,4 @@
-# End-of-Workshop Assignment: Deep Learning Capstone
+# End-of-Workshop Assignment: Deep Learning Project
 
 **Timeframe:** 1 Week  
 **Format:** Open-ended Project
@@ -51,6 +51,23 @@ You are required to identify a dataset, define a classification problem, and bui
     *   **Data Analysis**: Brief EDA (Exploratory Data Analysis).
     *   **Results**: Final metrics and plots of loss curves.
     *   **Conclusion**: What worked? What didn't?
+3. **Project Structure**: The suggested project structure should be like this:
+
+```
+MyProject/
+├── data/
+│   ├── <insert dataset name here>/
+│   │   ├── train.npy
+│   │   ├── test.npy
+│   │   └── val.npy
+├── models/
+├── config.yaml
+├── main.py
+├── train.py
+├── test.py
+├── README.md   # Any project is just as good as its documentation.
+├── requirements.txt/pyproject.toml
+```
 
 ## 💡 Suggestions & Project Ideas
 If you aren't sure where to start, consider these domains:
@@ -64,7 +81,7 @@ If you aren't sure where to start, consider these domains:
 *   **Dataset**: [EMBER](https://github.com/elastic/ember) (Tabular).
 *   **Task**: Classify software into malware families/classifiy cyber attacks based on network flows.
 
-### 3. Malware Classification (Raw bytes)
+### 3. IDS Classification (Raw bytes)
 *   **Dataset**: [UNSW-NB15](https://www.unb.ca/cic/datasets/cic-unsw-nb15.html) (Pcap Files).
 *   **Task**: Classify network packets into different types of cyber attacks.
 
@@ -75,7 +92,7 @@ To take your project to the next level (optional extensions):
 1.  **Deployment**: Export your trained model to **ONNX** format (refer to the `IDS/convert.py` example in this repo) and run inference using ONNX Runtime.
 2.  **Transfer Learning**: Instead of training from scratch, utilize a pretrained model (like ResNet18 or EfficientNet) and fine-tune it on your data.
 3.  **Hyperparameter Optimization**: Use automated tools (like WandB Sweeps) to find the optimal Learning Rate and Batch Size.
-4.  **Explainability**: Attempt to visualize *what* your model is looking at (e.g., using confusion matrices or feature importance).
+4.  **Explainability**: Attempt to visualize *what* your model is looking at (e.g., using DeepSHAP or LIME).
 
 ## ✅ Evaluation Criteria
 *   **Code Quality**: Is the code modular and dynamic? Are functions (like training loops) reused?
